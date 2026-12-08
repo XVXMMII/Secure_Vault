@@ -1,3 +1,4 @@
+
 # Secure Vault – Windows Password Manager
 
 ## Kiến trúc
@@ -136,3 +137,6 @@ secure_vault/
 - Token riêng theo user/vault đã có; chưa có giao diện quản trị user.
 - Chưa có passkey hoặc trình duyệt extension; TOTP và import/export CSV đã được hỗ trợ.
 - Auto-lock mặc định 1 phút.
+=======
+# Secure_Vault
+6249e5662c14da3954b22a8b7e90d2ac71109599
